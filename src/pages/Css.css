@@ -1,0 +1,136 @@
+
+.rynott-card {
+  background: #121a2f;
+  color: #e8ecf6;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.rynott-title {
+  font-weight: 700;
+  color: #4f7cff;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #aab3c7;
+}
+
+.form-control {
+  background: #0b1221;
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #e8ecf6;
+}
+
+.form-control:focus {
+  border-color: #4f7cff;
+  box-shadow: 0 0 0 0.2rem rgba(79,124,255,0.25);
+}
+
+button.btn-primary {
+  background: linear-gradient(90deg, #4f7cff, #00d3a7);
+  border: none;
+  font-weight: 600;
+}
+
+
+/* Background image for grocery cart */
+/* Dark background image with overlay */
+.cart-bg {
+  position: relative;
+  background: url("/images/bg-large.jpg") no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  margin-top: 0%;
+  align-items: center;
+}
+
+/* Overlay to darken background */
+.cart-bg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5); /* adjust darkness */
+  z-index: 0;
+}
+
+/* Cart container styling */
+.cart-page {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.85); /* semi-transparent white */
+  border: 2px solid #28a745; /* green border for grocery theme */
+  border-radius: 12px;
+  padding: 30px;
+  align-items: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  
+}
+
+/* Title */
+.cart-title {
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+/* Table styling */
+.cart-table {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.qty-input {
+  width: 60px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Buttons */
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Wishlist.css */
+.wishlist-page {
+  background: #0b1221;
+  color: #e8ecf6;
+  border-radius: 12px;
+}
+
+.rynott-title {
+  font-weight: 700;
+  color: #4f7cff;
+}
+
+.wishlist-table th,
+.wishlist-table td {
+  vertical-align: middle;
+}
+
+button.btn-success {
+  background: linear-gradient(90deg, #00d3a7, #4f7cff);
+  border: none;
+  font-weight: 600;
+}
+
+
+h2 {
+  font-weight: bold;
+}
+
+.card-header {
+  font-size: 1.2rem;
+}
+
+img {
+  border-radius: 6px;
+}
